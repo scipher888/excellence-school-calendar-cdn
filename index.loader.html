@@ -12,8 +12,8 @@
 </head><body>
 <script>
 (async()=>{
-  const v='1ad9fb9ae8';
-  const base='https://cdn.jsdelivr.net/gh/scipher888/excellence-school-calendar-cdn@64f7aba48ad66d367b905badb798089a9d37b901';
+  const v='70c2cfcbf4';
+  const base='https://cdn.jsdelivr.net/gh/scipher888/excellence-school-calendar-cdn@4fa5698a490c3f3b8a548d7a96e65b4286a362d8';
   const urls=[1,2,3,4,5,6,7,8].map(i=>base+'/index.zlib.p'+i+'?v='+v);
   const bufs=await Promise.all(urls.map(u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u+' '+r.status);return r.arrayBuffer()})));
   let n=0; for(const b of bufs) n+=b.byteLength;
